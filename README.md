@@ -5,10 +5,12 @@ Aqui meu portfolio com varios projetos,
 
 ## Projects Made:
 * DashBoards in Looker
+- DashBoard in Power BI:
+  - Google Store
+  - Desempenho RPA
 * Negative Binomial Modeling
 * Temporal Series
 * Logistic Regression
-* DashBoard in Power BI
 * A/B test with Abacus.AI
 * AI agent with n8n to Automated Analyses
 
